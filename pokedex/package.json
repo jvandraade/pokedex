@@ -1,0 +1,12 @@
+{
+  "name": "pokedex",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm --filter @axkrum/pokedex-web dev",
+    "build:web": "pnpm --filter @axkrum/pokedex-web build"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  }
+}
